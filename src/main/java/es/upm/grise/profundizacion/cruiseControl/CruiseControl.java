@@ -10,14 +10,33 @@ public class CruiseControl {
 	/*
 	 * Constructor
 	 */
-	public CruiseControl(Speedometer speedometer) {}
+	public CruiseControl(Speedometer speedometer) {
+		this.speedometer = speedometer;
+		this.speedSet = null;
+		this.speedLimit = null;
+	}
 	
 	
 	
-	/*
-	 * Method to code / test
-	 */
-	public void setSpeedSet(int speedSet) {}
+
+	public void setSpeedSet(int speedSet) {
+		this.speedSet = speedSet;
+		 if (speedSet < 0) {
+      throw new IllegalArgumentException("IncorrectSpeedSetException");
+    }
+    if (speedLimit > speedSet) {
+			this.speedSet = speedSet;
+    }else{
+	  throw new IllegalArgumentException("SpeedSetAboveSpeedLimitException");
+    
+		
+	}
+
+  
+
+
+
+	}
 	
 	
 

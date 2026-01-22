@@ -4,7 +4,7 @@ public class Speedometer {
 	
 	int currentSpeed;
 	
-	void setCurrentSpeed(int currentSpeed) {
+	public void setCurrentSpeed(int currentSpeed) {
 		this.currentSpeed = currentSpeed;
 	}
 

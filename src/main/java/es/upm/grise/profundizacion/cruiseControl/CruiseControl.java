@@ -13,6 +13,7 @@ public class CruiseControl {
 	public CruiseControl(Speedometer speedometer) {
 		speedSet = null;
 		speedLimit = null;
+		this.speedometer = speedometer;
 	}
 	
 	

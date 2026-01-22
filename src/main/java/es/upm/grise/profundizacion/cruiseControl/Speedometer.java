@@ -6,6 +6,10 @@ public class Speedometer {
 	// The reason is to facilitate unit testing
 	
 	int currentSpeed;
+
+	public Speedometer(int currentSpeed){
+		this.currentSpeed = currentSpeed;
+	}
 	
 	void setCurrentSpeed(int currentSpeed) {
 		

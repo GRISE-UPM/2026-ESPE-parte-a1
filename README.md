@@ -1,2 +1,4 @@
-# Cruiser
-Complete code for the Cruiser task - Testing Bias experiment 
+
+Investigación
+
+Nombres y apellidos: Steven David Egas Jácome

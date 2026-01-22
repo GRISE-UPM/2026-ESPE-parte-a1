@@ -10,14 +10,18 @@ public class CruiseControl {
 	/*
 	 * Constructor
 	 */
-	public CruiseControl(Speedometer speedometer) {}
+	public CruiseControl(Speedometer speedometer) {
+		this.speedometer = speedometer;
+	}
 	
 	
 	
 	/*
 	 * Method to code / test
 	 */
-	public void setSpeedSet(int speedSet) {}
+	public void setSpeedSet(int speedSet) {
+		this.speedSet = speedSet;
+	}
 	
 	
 
@@ -41,5 +45,17 @@ public class CruiseControl {
 		return speedSet;
 		
 	}
+
+	public void setSpeedSet(Integer speedSet) {
+		
+		this.speedSet = speedSet;
+		
+	}
+
+	public void setpeedLimit(Integer speedLimit) {
+		
+		this.speedLimit = speedLimit;
+		
+	}	
 
 }

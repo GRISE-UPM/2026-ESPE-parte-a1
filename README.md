@@ -1,2 +1,1 @@
-# Cruiser
-Complete code for the Cruiser task - Testing Bias experiment 
+Lenin Isaac Erazo Campos

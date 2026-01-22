@@ -10,20 +10,24 @@ public class CruiseControl {
 	/*
 	 * Constructor
 	 */
-	public CruiseControl(Speedometer speedometer) {}
-	
-	
-	
-	/*
-	 * Method to code / test
-	 */
-	public void setSpeedSet(int speedSet) {}
-	
-	
+	public CruiseControl(Speedometer speedometer) {
 
-	/*
-	 * Other setters & getters
-	 */
+		this.speedometer = speedometer;
+		this.speedSet = null;
+		this.speedLimit = null;
+
+	}
+
+	public void setSpeedSet(int speedSet) {
+		if (speedSet <= 0) {
+			throw new RuntimeException("La velocidad establecida debe ser mayor que 0");
+		}
+		if (speedLimit != null && speedSet > speedLimit) {
+			throw new RuntimeException("La velocidiad establecida no debe ser mayor al limite de velocidad");
+		}
+		this.speedSet = speedSet;
+	}
+	
 	public Integer getSpeedLimit() {
 		
 		return speedLimit;

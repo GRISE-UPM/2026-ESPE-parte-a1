@@ -7,23 +7,33 @@ public class CruiseControl {
 	private Integer speedSet;
 	private Integer speedLimit;
 
-	/*
-	 * Constructor
-	 */
-	public CruiseControl(Speedometer speedometer) {}
+	
+	public CruiseControl(Speedometer speedometer) {
+		this.speedometer = speedometer;
+		this.speedSet = null;
+		this.speedLimit = null;
+	}
 	
 	
 	
-	/*
-	 * Method to code / test
-	 */
-	public void setSpeedSet(int speedSet) {}
+	
+	public void setSpeedSet(int speedSet) throws IncorrectSpeedSetException, SpeedSetAboveSpeedLimitException {
+		
+		if (speedSet <= 0) {
+			throw new IncorrectSpeedSetException("Speed set must be strictly greater than zero");
+		}
+		
+		
+		if (speedLimit != null && speedSet > speedLimit) {
+			throw new SpeedSetAboveSpeedLimitException("Speed set cannot exceed speed limit");
+		}
+		
+		this.speedSet = speedSet;
+	}
 	
 	
 
-	/*
-	 * Other setters & getters
-	 */
+	
 	public Integer getSpeedLimit() {
 		
 		return speedLimit;
